@@ -73,7 +73,7 @@ export const ShareCard: React.FC<{ data: ShareScene }> = ({ data }) => {
       </div>
 
       <Reveal at={LIST + 50} style={{ position: "absolute", left: 90, right: 90, top: 1700, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <Wordmark tone="white" width={230} />
+        <Wordmark tone="white" width={brand.logo ? 230 : 150} />
         <div style={{ ...type.wide, fontSize: 40, color: theme.text }}>{brand.site.toUpperCase()}</div>
       </Reveal>
 

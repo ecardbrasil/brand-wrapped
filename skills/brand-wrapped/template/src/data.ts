@@ -25,7 +25,7 @@ export const scenes: SceneData[] = [
     total: 22000,
     stack: { label: "We stacked it all.", name: "22,000 bottles", caption: "One on top of the other: 5 km high." },
     refs: [
-      { label: "That's", name: "Christ the Redeemer", plural: "Christ the Redeemer statues", heightM: 38, silhouette: "statue", caption: "He would need an elevator." },
+      { label: "That's", name: "Statue of Liberty", plural: "Statues of Liberty", heightM: 93, silhouette: "statue", caption: "Lady Liberty would need an elevator." },
       { label: "Or", name: "Eiffel Tower", plural: "Eiffel Towers", heightM: 330, silhouette: "tower", caption: "Paris called to ask what is going on." },
     ],
     goal: { label: "And it reached", name: "of Everest", heightM: 8849, caption: "Next year **we reach the top.**" },

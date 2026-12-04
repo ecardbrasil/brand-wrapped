@@ -25,6 +25,7 @@ A typical video: opener, number, scale, cut, number x3, top, share, outro = abou
 Numbers are rounded and grouped with `brand.locale`. For decimals or currency, put the formatted value in `name`/`caption` and count an integer (cents, units).
 
 ### scale
+Keep each landmark `plural` under ~20 characters: it must fit on one line at 64 px or it collides with the caption.
 See `analogies.md`. Fields: `unit` (`bottle`, `can`, `box`, `dot` and its real `heightM`), `total` (count of units), `stack`, `refs` (exactly two landmarks, each with `heightM`, `silhouette`, texts), `goal` (the mountain, with `heightM`). Derived and computed in code: total height, how many of each landmark, percent of the goal, remaining distance. `goal.heightM` must be larger than `total * unit.heightM`, otherwise the percent clamps at 97 %.
 
 If the brand has nothing stackable (software, services), stack **time** instead: pick a unit like "support tickets" and give it a physical stand-in (a sheet of paper, 0.1 mm) and be explicit in copy that it is a stand-in; or skip the `scale` scene and use two extra `number` slides with a comparison in the caption ("that is 3 full days of ... non-stop").

@@ -6,6 +6,15 @@ Built with [Remotion](https://www.remotion.dev). Born from a real retrospective 
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md)*
 
+## Screenshots
+
+| | | | |
+|---|---|---|---|
+| ![Opener](docs/screenshots/opener.jpg) | ![Number](docs/screenshots/number.jpg) | ![Scale: climb](docs/screenshots/scale-climb.jpg) | ![Scale: summit](docs/screenshots/scale-summit.jpg) |
+| ![Cut](docs/screenshots/cut.jpg) | ![Ranking](docs/screenshots/ranking.jpg) | ![Share card](docs/screenshots/share.jpg) | ![Outro](docs/screenshots/outro.jpg) |
+
+*Frames rendered from the template with sample data (a fictional coffee shop).*
+
 ## What you get
 
 Tell your agent "make a Wrapped for my business". It will:
@@ -22,7 +31,7 @@ Scenes: opener, hero number, scale scene (analogies), cut, supporting numbers, r
 Claude Code (personal skills):
 
 ```bash
-git clone https://github.com/<you>/brand-wrapped.git
+git clone https://github.com/ecardbrasil/brand-wrapped.git
 cp -r brand-wrapped/skills/brand-wrapped ~/.claude/skills/
 ```
 

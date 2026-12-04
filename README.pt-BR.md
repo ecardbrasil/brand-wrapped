@@ -6,6 +6,15 @@ Feita com [Remotion](https://www.remotion.dev). Nasceu de um vídeo real de retr
 
 *Read in English: [README.md](README.md)*
 
+## Capturas
+
+| | | | |
+|---|---|---|---|
+| ![Opener](docs/screenshots/opener.jpg) | ![Number](docs/screenshots/number.jpg) | ![Scale: climb](docs/screenshots/scale-climb.jpg) | ![Scale: summit](docs/screenshots/scale-summit.jpg) |
+| ![Cut](docs/screenshots/cut.jpg) | ![Ranking](docs/screenshots/ranking.jpg) | ![Share card](docs/screenshots/share.jpg) | ![Outro](docs/screenshots/outro.jpg) |
+
+*Quadros renderizados do template com dados de exemplo (uma cafeteria fictícia).*
+
 ## O que você recebe
 
 Diga ao seu agente "faça um Wrapped do meu negócio". Ele vai:
@@ -22,7 +31,7 @@ Cenas: abertura, número principal, cena de escala (analogias), virada, números
 Claude Code (skills pessoais):
 
 ```bash
-git clone https://github.com/<voce>/brand-wrapped.git
+git clone https://github.com/ecardbrasil/brand-wrapped.git
 cp -r brand-wrapped/skills/brand-wrapped ~/.claude/skills/
 ```
 
